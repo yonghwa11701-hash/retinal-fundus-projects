@@ -53,11 +53,8 @@ def augment(x, y, dev):
     ang = torch.empty(B, device=dev).uniform_(-15, 15) * math.pi / 180
     fx = torch.where(torch.rand(B, device=dev) < 0.5, -1.0, 1.0)
     fy = torch.where(torch.rand(B, device=dev) < 0.5, -1.0, 1.0)
-    # NOTE: the -sin term is not multiplied by the vertical flip, so when fy = -1 this matrix is a rotation
-    # plus a mild shear (up to ~0.5 at 15 degrees), not a pure rotation + flip. It is applied identically to
-    # image and mask, so it is a valid augmentation; it is kept as run so the published results reproduce.
     th = torch.zeros(B, 2, 3, device=dev)
-    th[:, 0, 0] = torch.cos(ang) * fx; th[:, 0, 1] = -torch.sin(ang)
+    th[:, 0, 0] = torch.cos(ang) * fx; th[:, 0, 1] = -torch.sin(ang) * fy  # rotation @ diag(fx, fy)
     th[:, 1, 0] = torch.sin(ang) * fx; th[:, 1, 1] = torch.cos(ang) * fy
     g = F.affine_grid(th, x.shape, align_corners=False)
     return F.grid_sample(x, g, align_corners=False), (F.grid_sample(y, g, mode="nearest", align_corners=False))

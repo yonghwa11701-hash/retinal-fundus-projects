@@ -1,0 +1,2121 @@
+{
+  "selected_epoch": 39,
+  "val_log": [
+    {
+      "epoch": 1,
+      "val_dice": 0.8094495489139458,
+      "loss": 0.9697388410568237,
+      "minutes": 2.066561524073283
+    },
+    {
+      "epoch": 2,
+      "val_dice": 0.853169308239798,
+      "loss": 0.47824805974960327,
+      "minutes": 2.400621513525645
+    },
+    {
+      "epoch": 3,
+      "val_dice": 0.8597797148840648,
+      "loss": 0.3654758930206299,
+      "minutes": 2.7362450838088987
+    },
+    {
+      "epoch": 4,
+      "val_dice": 0.8760240481723025,
+      "loss": 0.3029721975326538,
+      "minutes": 3.071263682842255
+    },
+    {
+      "epoch": 5,
+      "val_dice": 0.8819229857590113,
+      "loss": 0.28023362159729004,
+      "minutes": 3.4089999397595725
+    },
+    {
+      "epoch": 6,
+      "val_dice": 0.883265443039623,
+      "loss": 0.23059669137001038,
+      "minutes": 3.7466145118077594
+    },
+    {
+      "epoch": 7,
+      "val_dice": 0.8575276206056811,
+      "loss": 0.28757452964782715,
+      "minutes": 4.0852034767468774
+    },
+    {
+      "epoch": 8,
+      "val_dice": 0.8748709374155609,
+      "loss": 0.557913064956665,
+      "minutes": 4.419007364908854
+    },
+    {
+      "epoch": 9,
+      "val_dice": 0.8914378824235827,
+      "loss": 0.5401200652122498,
+      "minutes": 4.75649985074997
+    },
+    {
+      "epoch": 10,
+      "val_dice": 0.8849075439926039,
+      "loss": 0.19578731060028076,
+      "minutes": 5.0924455960591635
+    },
+    {
+      "epoch": 11,
+      "val_dice": 0.8760818836480756,
+      "loss": 0.6288424730300903,
+      "minutes": 5.42821505467097
+    },
+    {
+      "epoch": 12,
+      "val_dice": 0.8987403828448505,
+      "loss": 0.20348945260047913,
+      "minutes": 5.767529745896657
+    },
+    {
+      "epoch": 13,
+      "val_dice": 0.8958373148427513,
+      "loss": 0.19671112298965454,
+      "minutes": 6.109226874510447
+    },
+    {
+      "epoch": 14,
+      "val_dice": 0.8993084843287965,
+      "loss": 0.167523592710495,
+      "minutes": 6.448233354091644
+    },
+    {
+      "epoch": 15,
+      "val_dice": 0.8961858943715443,
+      "loss": 0.1864636242389679,
+      "minutes": 6.7896958986918134
+    },
+    {
+      "epoch": 16,
+      "val_dice": 0.8940140500179651,
+      "loss": 0.20324720442295074,
+      "minutes": 7.126933825016022
+    },
+    {
+      "epoch": 17,
+      "val_dice": 0.9109839926052092,
+      "loss": 0.16768360137939453,
+      "minutes": 7.468988315264384
+    },
+    {
+      "epoch": 18,
+      "val_dice": 0.9057054421896555,
+      "loss": 0.2496538609266281,
+      "minutes": 7.813532014687856
+    },
+    {
+      "epoch": 19,
+      "val_dice": 0.9050666356948657,
+      "loss": 0.22604171931743622,
+      "minutes": 8.154284687836965
+    },
+    {
+      "epoch": 20,
+      "val_dice": 0.9088462496061838,
+      "loss": 0.17228218913078308,
+      "minutes": 8.495543797810873
+    },
+    {
+      "epoch": 21,
+      "val_dice": 0.8926346676219058,
+      "loss": 0.22826217114925385,
+      "minutes": 8.839512161413829
+    },
+    {
+      "epoch": 22,
+      "val_dice": 0.8985195199645329,
+      "loss": 0.1574825495481491,
+      "minutes": 9.180644738674165
+    },
+    {
+      "epoch": 23,
+      "val_dice": 0.9068337291202933,
+      "loss": 0.18937823176383972,
+      "minutes": 9.520824706554412
+    },
+    {
+      "epoch": 24,
+      "val_dice": 0.9075594495797721,
+      "loss": 0.3914235234260559,
+      "minutes": 9.859670607248942
+    },
+    {
+      "epoch": 25,
+      "val_dice": 0.9117974245474404,
+      "loss": 0.26160159707069397,
+      "minutes": 10.19990604321162
+    },
+    {
+      "epoch": 26,
+      "val_dice": 0.9144445098399091,
+      "loss": 0.21042048931121826,
+      "minutes": 10.548974255720774
+    },
+    {
+      "epoch": 27,
+      "val_dice": 0.9147793899010931,
+      "loss": 0.1859174370765686,
+      "minutes": 10.899502948919933
+    },
+    {
+      "epoch": 28,
+      "val_dice": 0.9114860131303789,
+      "loss": 0.2723392844200134,
+      "minutes": 11.252227596441905
+    },
+    {
+      "epoch": 29,
+      "val_dice": 0.9146994348641642,
+      "loss": 0.12759588658809662,
+      "minutes": 11.600151828924815
+    },
+    {
+      "epoch": 30,
+      "val_dice": 0.911031625191404,
+      "loss": 0.26267296075820923,
+      "minutes": 11.94630713860194
+    },
+    {
+      "epoch": 31,
+      "val_dice": 0.9127230469000989,
+      "loss": 0.1606665700674057,
+      "minutes": 12.291310218969981
+    },
+    {
+      "epoch": 32,
+      "val_dice": 0.9154746133658732,
+      "loss": 0.16706398129463196,
+      "minutes": 12.639494613806407
+    },
+    {
+      "epoch": 33,
+      "val_dice": 0.9144364438285845,
+      "loss": 0.23434071242809296,
+      "minutes": 12.988346536954245
+    },
+    {
+      "epoch": 34,
+      "val_dice": 0.9149703289838329,
+      "loss": 0.20143182575702667,
+      "minutes": 13.33483499288559
+    },
+    {
+      "epoch": 35,
+      "val_dice": 0.9167685892973149,
+      "loss": 0.1952887624502182,
+      "minutes": 13.68093591928482
+    },
+    {
+      "epoch": 36,
+      "val_dice": 0.9162587538898372,
+      "loss": 0.21381394565105438,
+      "minutes": 14.028061012427012
+    },
+    {
+      "epoch": 37,
+      "val_dice": 0.9166545947960183,
+      "loss": 0.21377620100975037,
+      "minutes": 14.364225669701893
+    },
+    {
+      "epoch": 38,
+      "val_dice": 0.9169671393907378,
+      "loss": 0.14682182669639587,
+      "minutes": 14.699935416380564
+    },
+    {
+      "epoch": 39,
+      "val_dice": 0.9173918422595407,
+      "loss": 0.19007235765457153,
+      "minutes": 15.039416964848836
+    },
+    {
+      "epoch": 40,
+      "val_dice": 0.9172279066749754,
+      "loss": 0.1582837998867035,
+      "minutes": 15.379064814249675
+    }
+  ],
+  "n_test": 200,
+  "overall": {
+    "dice": {
+      "mean": 0.901642241679857,
+      "ci95": [
+        0.887073119364228,
+        0.913277773016968
+      ]
+    },
+    "sensitivity": {
+      "mean": 0.8950043704977813,
+      "ci95": [
+        0.8786647098829617,
+        0.9083715157338244
+      ]
+    },
+    "specificity": {
+      "mean": 0.9941693587896628,
+      "ci95": [
+        0.9937621356283668,
+        0.9945288889252106
+      ]
+    },
+    "accuracy": {
+      "mean": 0.9883991384506225,
+      "ci95": [
+        0.9877322089076043,
+        0.9890357790887355
+      ]
+    },
+    "auroc": {
+      "mean": 0.9832480264184863,
+      "ci95": [
+        0.9765827386789403,
+        0.9881622110134526
+      ]
+    }
+  },
+  "by_group": {
+    "AMD": {
+      "dice": 0.9264443633341343,
+      "sensitivity": 0.9243359100768274,
+      "specificity": 0.9942810422039449,
+      "accuracy": 0.9892552852630615,
+      "auroc": 0.9896606083452041,
+      "n": 50
+    },
+    "diabetic retinopathy": {
+      "dice": 0.905955488214717,
+      "sensitivity": 0.8982218957158604,
+      "specificity": 0.9945611801586338,
+      "accuracy": 0.9886729097366334,
+      "auroc": 0.9880646828202441,
+      "n": 50
+    },
+    "glaucoma": {
+      "dice": 0.8622229598938925,
+      "sensitivity": 0.8500670513418782,
+      "specificity": 0.9953072494804955,
+      "accuracy": 0.9900508975982666,
+      "auroc": 0.9636509276797129,
+      "n": 50
+    },
+    "normal": {
+      "dice": 0.9119461552766834,
+      "sensitivity": 0.9073926248565591,
+      "specificity": 0.9925279633155771,
+      "accuracy": 0.9856174612045288,
+      "auroc": 0.9916158868287843,
+      "n": 50
+    }
+  },
+  "gpu": "NVIDIA L4",
+  "torch": "2.15.0+cu132",
+  "per_image": [
+    {
+      "dice": 0.9443661599280531,
+      "sensitivity": 0.9482676608290213,
+      "specificity": 0.9934269856273014,
+      "accuracy": 0.9889678955078125,
+      "auroc": 0.995669921349152,
+      "image": "1_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9048195416782128,
+      "sensitivity": 0.8755517779582255,
+      "specificity": 0.993782033176704,
+      "accuracy": 0.9826388359069824,
+      "auroc": 0.9629791848349532,
+      "image": "2_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9417334304442826,
+      "sensitivity": 0.95894445222978,
+      "specificity": 0.9903505430550421,
+      "accuracy": 0.98687744140625,
+      "auroc": 0.9955902829434977,
+      "image": "3_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.925557906460501,
+      "sensitivity": 0.9096527023897949,
+      "specificity": 0.9951796652566897,
+      "accuracy": 0.9883987903594971,
+      "auroc": 0.9802314777539491,
+      "image": "4_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9425350046765737,
+      "sensitivity": 0.9396106540308923,
+      "specificity": 0.9937750060338769,
+      "accuracy": 0.9881935119628906,
+      "auroc": 0.9887739312084208,
+      "image": "5_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9333539429374088,
+      "sensitivity": 0.9239913951401558,
+      "specificity": 0.9951191756853088,
+      "accuracy": 0.9894118309020996,
+      "auroc": 0.9840577537706399,
+      "image": "6_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9187734356471016,
+      "sensitivity": 0.9128429831442744,
+      "specificity": 0.9935497028152287,
+      "accuracy": 0.9870986938476562,
+      "auroc": 0.9777626380655295,
+      "image": "7_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.8902313710506108,
+      "sensitivity": 0.8657210163095826,
+      "specificity": 0.9943943294856789,
+      "accuracy": 0.9858903884887695,
+      "auroc": 0.9671650334297307,
+      "image": "8_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9483740019087632,
+      "sensitivity": 0.9670824921647323,
+      "specificity": 0.9929359321970915,
+      "accuracy": 0.9906368255615234,
+      "auroc": 0.9962952126170769,
+      "image": "9_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9059200133034007,
+      "sensitivity": 0.897690992605409,
+      "specificity": 0.9937202313086566,
+      "accuracy": 0.9870510101318359,
+      "auroc": 0.9824008159464976,
+      "image": "10_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9243153053171174,
+      "sensitivity": 0.9102845889020852,
+      "specificity": 0.9948880278445946,
+      "accuracy": 0.9881794452667236,
+      "auroc": 0.9860182182382757,
+      "image": "11_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.949136792397695,
+      "sensitivity": 0.9565890924940951,
+      "specificity": 0.9947929286352087,
+      "accuracy": 0.9917001724243164,
+      "auroc": 0.997844110718469,
+      "image": "12_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9562752492377985,
+      "sensitivity": 0.965015227967476,
+      "specificity": 0.9950908120353613,
+      "accuracy": 0.9925527572631836,
+      "auroc": 0.9964923625834841,
+      "image": "13_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9551253977986044,
+      "sensitivity": 0.9621538316745488,
+      "specificity": 0.9953630961399955,
+      "accuracy": 0.992671012878418,
+      "auroc": 0.9973564080169633,
+      "image": "14_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9498583720805943,
+      "sensitivity": 0.9565672036562036,
+      "specificity": 0.995163030302717,
+      "accuracy": 0.992171049118042,
+      "auroc": 0.9974551040233532,
+      "image": "15_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9295198203502212,
+      "sensitivity": 0.9064763546582126,
+      "specificity": 0.996095854191226,
+      "accuracy": 0.9887831211090088,
+      "auroc": 0.9830779388852607,
+      "image": "16_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9506951549125877,
+      "sensitivity": 0.9370675022848935,
+      "specificity": 0.9967832719710427,
+      "accuracy": 0.9916582107543945,
+      "auroc": 0.9961245744420036,
+      "image": "17_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.8421287575105572,
+      "sensitivity": 0.7612952171877775,
+      "specificity": 0.9978333276370348,
+      "accuracy": 0.9873521327972412,
+      "auroc": 0.9604232331828394,
+      "image": "18_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9182983453562289,
+      "sensitivity": 0.9024875961582229,
+      "specificity": 0.9957694299911771,
+      "accuracy": 0.9899063110351562,
+      "auroc": 0.9828152368937195,
+      "image": "19_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.946544252182194,
+      "sensitivity": 0.9536864183431433,
+      "specificity": 0.99416012540835,
+      "accuracy": 0.990645170211792,
+      "auroc": 0.9967482137821071,
+      "image": "20_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9254118580385734,
+      "sensitivity": 0.9288702213898553,
+      "specificity": 0.994105130637994,
+      "accuracy": 0.9895541667938232,
+      "auroc": 0.9921231238857101,
+      "image": "21_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9529014779309538,
+      "sensitivity": 0.9580130762474959,
+      "specificity": 0.9952242474165901,
+      "accuracy": 0.9921331405639648,
+      "auroc": 0.9965292867610211,
+      "image": "22_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.707068602321187,
+      "sensitivity": 0.7109649903277098,
+      "specificity": 0.9728164069345789,
+      "accuracy": 0.9510645866394043,
+      "auroc": 0.9224275243168765,
+      "image": "23_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9134837626166049,
+      "sensitivity": 0.9293112125146431,
+      "specificity": 0.9937064235714133,
+      "accuracy": 0.9900760650634766,
+      "auroc": 0.9958940474616649,
+      "image": "24_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.941727055783261,
+      "sensitivity": 0.9433837173816197,
+      "specificity": 0.9956147340637932,
+      "accuracy": 0.9920647144317627,
+      "auroc": 0.9953914850449794,
+      "image": "25_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9512292428515619,
+      "sensitivity": 0.9608149901974729,
+      "specificity": 0.994452675545132,
+      "accuracy": 0.9915769100189209,
+      "auroc": 0.9953507381735307,
+      "image": "26_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.893181214556938,
+      "sensitivity": 0.8805902292202598,
+      "specificity": 0.9960577444677221,
+      "accuracy": 0.9912741184234619,
+      "auroc": 0.9904040917990424,
+      "image": "27_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9415395984570251,
+      "sensitivity": 0.9511958088765318,
+      "specificity": 0.9944535312003032,
+      "accuracy": 0.991248607635498,
+      "auroc": 0.9977167160376769,
+      "image": "28_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9299274485095813,
+      "sensitivity": 0.9224488458577021,
+      "specificity": 0.9951762606197476,
+      "accuracy": 0.9898841381072998,
+      "auroc": 0.9888754623527213,
+      "image": "29_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9276181569422074,
+      "sensitivity": 0.9198472233671311,
+      "specificity": 0.9952710111806844,
+      "accuracy": 0.9900355339050293,
+      "auroc": 0.9936549883669231,
+      "image": "30_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9515029941489311,
+      "sensitivity": 0.9635630398648465,
+      "specificity": 0.9940754795660873,
+      "accuracy": 0.991405725479126,
+      "auroc": 0.9976636512820997,
+      "image": "31_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.954515491100857,
+      "sensitivity": 0.9603642843001385,
+      "specificity": 0.9952230485110398,
+      "accuracy": 0.9922845363616943,
+      "auroc": 0.9987702499738573,
+      "image": "32_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9360817541369791,
+      "sensitivity": 0.960303876733211,
+      "specificity": 0.9893312212134927,
+      "accuracy": 0.9862985610961914,
+      "auroc": 0.9967747001297766,
+      "image": "33_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9322697546548924,
+      "sensitivity": 0.9549712477680916,
+      "specificity": 0.9926581743465706,
+      "accuracy": 0.9899206161499023,
+      "auroc": 0.9975589326911273,
+      "image": "34_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9486176715477643,
+      "sensitivity": 0.9665707783193109,
+      "specificity": 0.9931133239924838,
+      "accuracy": 0.9907748699188232,
+      "auroc": 0.9974123796947811,
+      "image": "35_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9558176517724482,
+      "sensitivity": 0.9659866591470411,
+      "specificity": 0.9948095599861985,
+      "accuracy": 0.9923360347747803,
+      "auroc": 0.9984821533308212,
+      "image": "36_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.8284222129615938,
+      "sensitivity": 0.8110699455781417,
+      "specificity": 0.9944725125997472,
+      "accuracy": 0.9878277778625488,
+      "auroc": 0.9639907285708982,
+      "image": "37_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9276399560922064,
+      "sensitivity": 0.9224052304703275,
+      "specificity": 0.9953501164575771,
+      "accuracy": 0.990570068359375,
+      "auroc": 0.9949502100624669,
+      "image": "38_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.935352802772835,
+      "sensitivity": 0.9426937604329926,
+      "specificity": 0.9944943354960624,
+      "accuracy": 0.9908616542816162,
+      "auroc": 0.9976661373930904,
+      "image": "39_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9493593399291586,
+      "sensitivity": 0.9496723679527708,
+      "specificity": 0.9962604620311375,
+      "accuracy": 0.9930770397186279,
+      "auroc": 0.9954835881874016,
+      "image": "40_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.908283414142399,
+      "sensitivity": 0.8648505377406805,
+      "specificity": 0.9965824846965617,
+      "accuracy": 0.986095666885376,
+      "auroc": 0.9855388904947431,
+      "image": "41_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.8999510008529481,
+      "sensitivity": 0.8717323421024875,
+      "specificity": 0.9947156033077525,
+      "accuracy": 0.985541582107544,
+      "auroc": 0.9854793005691944,
+      "image": "42_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9199686359589909,
+      "sensitivity": 0.9238082834071373,
+      "specificity": 0.9945647347199773,
+      "accuracy": 0.9902904033660889,
+      "auroc": 0.9936592965489804,
+      "image": "43_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9383095701436943,
+      "sensitivity": 0.9230969667214315,
+      "specificity": 0.9957657423594184,
+      "accuracy": 0.9894490242004395,
+      "auroc": 0.9952760011530433,
+      "image": "44_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9454556914900951,
+      "sensitivity": 0.9393001256345327,
+      "specificity": 0.9969071806369502,
+      "accuracy": 0.9933979511260986,
+      "auroc": 0.9975828351754547,
+      "image": "45_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9420224844614254,
+      "sensitivity": 0.9493547978554241,
+      "specificity": 0.9951865090285245,
+      "accuracy": 0.9920804500579834,
+      "auroc": 0.9984050691524373,
+      "image": "46_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.914256431380626,
+      "sensitivity": 0.9456462747206484,
+      "specificity": 0.9939321781939187,
+      "accuracy": 0.9916625022888184,
+      "auroc": 0.9976128401135824,
+      "image": "47_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9575571637096854,
+      "sensitivity": 0.9611082337840728,
+      "specificity": 0.9957145491732821,
+      "accuracy": 0.9927833080291748,
+      "auroc": 0.9991022326776351,
+      "image": "48_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9562712443850372,
+      "sensitivity": 0.9594167938845453,
+      "specificity": 0.9956299342340923,
+      "accuracy": 0.9925589561462402,
+      "auroc": 0.9986079716556125,
+      "image": "49_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.9589122278777451,
+      "sensitivity": 0.9644604819145833,
+      "specificity": 0.9962132852101239,
+      "accuracy": 0.9938509464263916,
+      "auroc": 0.9993641315171299,
+      "image": "50_A.png",
+      "group": "AMD"
+    },
+    {
+      "dice": 0.8019336681793087,
+      "sensitivity": 0.7404082850535844,
+      "specificity": 0.9979245819629692,
+      "accuracy": 0.9929862022399902,
+      "auroc": 0.9696199703942302,
+      "image": "51_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9292361528787796,
+      "sensitivity": 0.9359658543301665,
+      "specificity": 0.9964470563549146,
+      "accuracy": 0.9938287734985352,
+      "auroc": 0.99605274311681,
+      "image": "52_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8950422734537351,
+      "sensitivity": 0.8484416260287967,
+      "specificity": 0.9968733632044939,
+      "accuracy": 0.9876933097839355,
+      "auroc": 0.9673682676581535,
+      "image": "53_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9493478379052751,
+      "sensitivity": 0.9568478138698437,
+      "specificity": 0.9945342150841074,
+      "accuracy": 0.9913365840911865,
+      "auroc": 0.9950267594541387,
+      "image": "54_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9305235773262568,
+      "sensitivity": 0.943558455298889,
+      "specificity": 0.9970453018349776,
+      "accuracy": 0.9952373504638672,
+      "auroc": 0.9992989161350181,
+      "image": "55_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9490602368290395,
+      "sensitivity": 0.9529996977563351,
+      "specificity": 0.9949019408715759,
+      "accuracy": 0.9913651943206787,
+      "auroc": 0.9967474592955674,
+      "image": "56_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.752092631256345,
+      "sensitivity": 0.8181467744624104,
+      "specificity": 0.9916270569404049,
+      "accuracy": 0.9876570701599121,
+      "auroc": 0.9838281482968662,
+      "image": "57_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.952192436340685,
+      "sensitivity": 0.9519589406538758,
+      "specificity": 0.9960709125177909,
+      "accuracy": 0.9927041530609131,
+      "auroc": 0.9980695000456502,
+      "image": "58_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.927504525306181,
+      "sensitivity": 0.9104047270588557,
+      "specificity": 0.9949662409314374,
+      "accuracy": 0.9875962734222412,
+      "auroc": 0.9862995598089348,
+      "image": "59_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9342342002289913,
+      "sensitivity": 0.9149518199965497,
+      "specificity": 0.996328386164466,
+      "accuracy": 0.9900302886962891,
+      "auroc": 0.9930198914160179,
+      "image": "60_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8135333018422296,
+      "sensitivity": 0.7553976556246368,
+      "specificity": 0.9953772641958568,
+      "accuracy": 0.9849414825439453,
+      "auroc": 0.9393689145324206,
+      "image": "61_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8256907763210505,
+      "sensitivity": 0.7725872892102423,
+      "specificity": 0.9936341132754268,
+      "accuracy": 0.9802517890930176,
+      "auroc": 0.9757529506972815,
+      "image": "62_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8851589424412325,
+      "sensitivity": 0.8692388075251063,
+      "specificity": 0.9922567104855616,
+      "accuracy": 0.982966423034668,
+      "auroc": 0.9810309807965214,
+      "image": "63_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9312176601573138,
+      "sensitivity": 0.9299930245803549,
+      "specificity": 0.9945754239423275,
+      "accuracy": 0.9897632598876953,
+      "auroc": 0.994106148349159,
+      "image": "64_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9451111438473526,
+      "sensitivity": 0.9363485528175506,
+      "specificity": 0.9962053264489341,
+      "accuracy": 0.991560697555542,
+      "auroc": 0.9963072149345469,
+      "image": "65_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9250883512622826,
+      "sensitivity": 0.9050896174175219,
+      "specificity": 0.9964449919132549,
+      "accuracy": 0.9905645847320557,
+      "auroc": 0.9926002825157288,
+      "image": "66_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8704588929713966,
+      "sensitivity": 0.8281056983753999,
+      "specificity": 0.9951395324209364,
+      "accuracy": 0.9849200248718262,
+      "auroc": 0.97016314516123,
+      "image": "67_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.891917594965079,
+      "sensitivity": 0.8641637664403219,
+      "specificity": 0.9934911558920324,
+      "accuracy": 0.9829835891723633,
+      "auroc": 0.9760776238324013,
+      "image": "68_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.948917392972647,
+      "sensitivity": 0.9390930272297974,
+      "specificity": 0.9961258638126509,
+      "accuracy": 0.9911127090454102,
+      "auroc": 0.9920779049155188,
+      "image": "69_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9551999925845707,
+      "sensitivity": 0.9540135533803217,
+      "specificity": 0.9963576015205211,
+      "accuracy": 0.9930860996246338,
+      "auroc": 0.9943522214552186,
+      "image": "70_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8735675038047099,
+      "sensitivity": 0.8316333358547215,
+      "specificity": 0.9969083449577011,
+      "accuracy": 0.9901361465454102,
+      "auroc": 0.9799547644669382,
+      "image": "71_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9430707265990012,
+      "sensitivity": 0.9389801797871044,
+      "specificity": 0.9957976635256459,
+      "accuracy": 0.9915752410888672,
+      "auroc": 0.9909475731200561,
+      "image": "72_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8536862209571319,
+      "sensitivity": 0.8545056551043366,
+      "specificity": 0.9881523381204625,
+      "accuracy": 0.9782102108001709,
+      "auroc": 0.9895472894878814,
+      "image": "73_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8520599619150182,
+      "sensitivity": 0.8606764507267766,
+      "specificity": 0.9864974139114779,
+      "accuracy": 0.9766800403594971,
+      "auroc": 0.9885639249981546,
+      "image": "74_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8404264194117367,
+      "sensitivity": 0.8444570846929916,
+      "specificity": 0.985710858866495,
+      "accuracy": 0.974461555480957,
+      "auroc": 0.9879572479206731,
+      "image": "75_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8241618534413216,
+      "sensitivity": 0.798554313298817,
+      "specificity": 0.9944779619173206,
+      "accuracy": 0.9870076179504395,
+      "auroc": 0.982558227095841,
+      "image": "76_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9499292538197454,
+      "sensitivity": 0.9569874820439155,
+      "specificity": 0.9952725413075597,
+      "accuracy": 0.9923813343048096,
+      "auroc": 0.9958587792576407,
+      "image": "77_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9076385265900451,
+      "sensitivity": 0.9457305799328143,
+      "specificity": 0.9947462073403123,
+      "accuracy": 0.9929511547088623,
+      "auroc": 0.9974798250315229,
+      "image": "78_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9444884949884035,
+      "sensitivity": 0.9549683744465528,
+      "specificity": 0.9945189711260967,
+      "accuracy": 0.99153733253479,
+      "auroc": 0.9982213599019103,
+      "image": "79_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9417025967321082,
+      "sensitivity": 0.9374969613202109,
+      "specificity": 0.9960510450932456,
+      "accuracy": 0.9920310974121094,
+      "auroc": 0.997347797254444,
+      "image": "80_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.945974515837833,
+      "sensitivity": 0.9559643916913947,
+      "specificity": 0.9950728683609831,
+      "accuracy": 0.9923233985900879,
+      "auroc": 0.9970917381927341,
+      "image": "81_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.837809756718169,
+      "sensitivity": 0.8063056934902387,
+      "specificity": 0.9956961367274035,
+      "accuracy": 0.9890580177307129,
+      "auroc": 0.9633792704174186,
+      "image": "82_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8739134557638208,
+      "sensitivity": 0.8611444688619335,
+      "specificity": 0.9918883049888755,
+      "accuracy": 0.9828810691833496,
+      "auroc": 0.9729508992942052,
+      "image": "83_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.916208379011305,
+      "sensitivity": 0.905555936437154,
+      "specificity": 0.9938108102855143,
+      "accuracy": 0.9867517948150635,
+      "auroc": 0.9858418357879822,
+      "image": "84_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.88855764557763,
+      "sensitivity": 0.891917730180661,
+      "specificity": 0.9909171558833286,
+      "accuracy": 0.9837079048156738,
+      "auroc": 0.9876698117195777,
+      "image": "85_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.905715489109033,
+      "sensitivity": 0.8858081542160927,
+      "specificity": 0.9946168991018325,
+      "accuracy": 0.9868707656860352,
+      "auroc": 0.9758976216420467,
+      "image": "86_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.948544538589701,
+      "sensitivity": 0.9416168025138757,
+      "specificity": 0.9962341419156784,
+      "accuracy": 0.9919078350067139,
+      "auroc": 0.9977316733033121,
+      "image": "87_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8815298334074008,
+      "sensitivity": 0.8524852687894425,
+      "specificity": 0.993577176369955,
+      "accuracy": 0.9832842350006104,
+      "auroc": 0.9828528318359614,
+      "image": "88_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9534912820291006,
+      "sensitivity": 0.9603376866658576,
+      "specificity": 0.9955173600630632,
+      "accuracy": 0.9928219318389893,
+      "auroc": 0.999014093883814,
+      "image": "89_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.932275499301962,
+      "sensitivity": 0.9236547367839394,
+      "specificity": 0.9957100977757609,
+      "accuracy": 0.9907357692718506,
+      "auroc": 0.9954668142156743,
+      "image": "90_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9180168203547902,
+      "sensitivity": 0.8873098321255819,
+      "specificity": 0.9960848233072063,
+      "accuracy": 0.9875171184539795,
+      "auroc": 0.985712696810439,
+      "image": "91_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8949642788056432,
+      "sensitivity": 0.900348641222784,
+      "specificity": 0.9912981508956146,
+      "accuracy": 0.9847240447998047,
+      "auroc": 0.9886956080768303,
+      "image": "92_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9048784307913577,
+      "sensitivity": 0.8834112126483461,
+      "specificity": 0.9945951378861915,
+      "accuracy": 0.9865338802337646,
+      "auroc": 0.9854276132617329,
+      "image": "93_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9366577188561411,
+      "sensitivity": 0.9267617339771531,
+      "specificity": 0.9970963400443553,
+      "accuracy": 0.9933838844299316,
+      "auroc": 0.9979094076495542,
+      "image": "94_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.8849057522770445,
+      "sensitivity": 0.9421630872035738,
+      "specificity": 0.9937735892283464,
+      "accuracy": 0.9921126365661621,
+      "auroc": 0.9958312036357686,
+      "image": "95_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9358085803513577,
+      "sensitivity": 0.951139505995593,
+      "specificity": 0.993248925760125,
+      "accuracy": 0.9900321960449219,
+      "auroc": 0.9967397801303467,
+      "image": "96_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.938853081310108,
+      "sensitivity": 0.9193386479633407,
+      "specificity": 0.9969147092279365,
+      "accuracy": 0.9912397861480713,
+      "auroc": 0.9961080906410313,
+      "image": "97_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9586382220120152,
+      "sensitivity": 0.9729462771898838,
+      "specificity": 0.9952206084736831,
+      "accuracy": 0.9934947490692139,
+      "auroc": 0.9993399331981723,
+      "image": "98_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9473841715964921,
+      "sensitivity": 0.9338588376258641,
+      "specificity": 0.9968024644823912,
+      "accuracy": 0.9918677806854248,
+      "auroc": 0.996224343112828,
+      "image": "99_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.9494538117059822,
+      "sensitivity": 0.95732073589151,
+      "specificity": 0.9955229212124911,
+      "accuracy": 0.9928390979766846,
+      "auroc": 0.9977434828562974,
+      "image": "100_D.png",
+      "group": "diabetic retinopathy"
+    },
+    {
+      "dice": 0.871270013948863,
+      "sensitivity": 0.8928229468731192,
+      "specificity": 0.9943417732025588,
+      "accuracy": 0.9908027648925781,
+      "auroc": 0.9818095004978289,
+      "image": "101_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.8766754373861035,
+      "sensitivity": 0.9007225334623921,
+      "specificity": 0.9920972412780162,
+      "accuracy": 0.9876408576965332,
+      "auroc": 0.9877140381203268,
+      "image": "102_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9112911138487032,
+      "sensitivity": 0.8679625360829024,
+      "specificity": 0.9967715198952203,
+      "accuracy": 0.9864199161529541,
+      "auroc": 0.9897785762189092,
+      "image": "103_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9225610414564304,
+      "sensitivity": 0.9057742647811526,
+      "specificity": 0.9959653436306041,
+      "accuracy": 0.9900836944580078,
+      "auroc": 0.9887825359632018,
+      "image": "104_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9496645910548863,
+      "sensitivity": 0.9497435538361896,
+      "specificity": 0.995512706339435,
+      "accuracy": 0.9917724132537842,
+      "auroc": 0.9976855340052369,
+      "image": "105_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9619809045647532,
+      "sensitivity": 0.9718381066899869,
+      "specificity": 0.9953494738249873,
+      "accuracy": 0.9932982921600342,
+      "auroc": 0.9985456964383562,
+      "image": "106_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9482221056242811,
+      "sensitivity": 0.9637767738561019,
+      "specificity": 0.9929227043870085,
+      "accuracy": 0.9902124404907227,
+      "auroc": 0.997173700905882,
+      "image": "107_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.8863751287573742,
+      "sensitivity": 0.855144999548288,
+      "specificity": 0.9979836487973643,
+      "accuracy": 0.9942140579223633,
+      "auroc": 0.9753470063029177,
+      "image": "108_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9467154563492346,
+      "sensitivity": 0.9597585629295905,
+      "specificity": 0.9938994980306878,
+      "accuracy": 0.9910809993743896,
+      "auroc": 0.9963633773379139,
+      "image": "109_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9417334397040267,
+      "sensitivity": 0.9510039928616364,
+      "specificity": 0.9944886971804505,
+      "accuracy": 0.9912586212158203,
+      "auroc": 0.9973852784304135,
+      "image": "110_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.8854933605523404,
+      "sensitivity": 0.8530769459122484,
+      "specificity": 0.9949391258087004,
+      "accuracy": 0.9858243465423584,
+      "auroc": 0.9665414938146714,
+      "image": "111_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9348463765334357,
+      "sensitivity": 0.9624247094583691,
+      "specificity": 0.9924624361963447,
+      "accuracy": 0.9902877807617188,
+      "auroc": 0.9982574937669474,
+      "image": "112_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.8064520081354604,
+      "sensitivity": 0.7697372267895358,
+      "specificity": 0.9971027988024707,
+      "accuracy": 0.9924674034118652,
+      "auroc": 0.966726103586576,
+      "image": "113_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.7266588769956139,
+      "sensitivity": 0.661722559671486,
+      "specificity": 0.9963616784269965,
+      "accuracy": 0.988900899887085,
+      "auroc": 0.9251515360565187,
+      "image": "114_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9309342788504935,
+      "sensitivity": 0.9323738770745572,
+      "specificity": 0.9942527254053564,
+      "accuracy": 0.9896018505096436,
+      "auroc": 0.9895861344213979,
+      "image": "115_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.8922842421466127,
+      "sensitivity": 0.8850581645495816,
+      "specificity": 0.9937761255348662,
+      "accuracy": 0.9873299598693848,
+      "auroc": 0.9790284053807553,
+      "image": "116_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9446114510027043,
+      "sensitivity": 0.9509606350913834,
+      "specificity": 0.9954221909358357,
+      "accuracy": 0.992387056350708,
+      "auroc": 0.9973804546245065,
+      "image": "117_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9425244612033937,
+      "sensitivity": 0.9421655176716474,
+      "specificity": 0.9942369580168101,
+      "accuracy": 0.9894611835479736,
+      "auroc": 0.9902487285029626,
+      "image": "118_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.6870085491800155,
+      "sensitivity": 0.6290286937204136,
+      "specificity": 0.9957688372907025,
+      "accuracy": 0.9882512092590332,
+      "auroc": 0.8769846219928205,
+      "image": "119_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9506520861806939,
+      "sensitivity": 0.9659716272702604,
+      "specificity": 0.9943791410576432,
+      "accuracy": 0.9921576976776123,
+      "auroc": 0.9987297310525002,
+      "image": "120_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.8789908125443118,
+      "sensitivity": 0.9043965347807024,
+      "specificity": 0.9950039610853522,
+      "accuracy": 0.9921462535858154,
+      "auroc": 0.9964116247153968,
+      "image": "121_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.11008368935448001,
+      "sensitivity": 0.061708549307788206,
+      "specificity": 0.9995650630598523,
+      "accuracy": 0.9927492141723633,
+      "auroc": 0.602430436695419,
+      "image": "122_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.13817908390250017,
+      "sensitivity": 0.07778373497375698,
+      "specificity": 0.9991739882447322,
+      "accuracy": 0.9836041927337646,
+      "auroc": 0.6212190338725226,
+      "image": "123_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9334114768735766,
+      "sensitivity": 0.9244553869168199,
+      "specificity": 0.9963261960052905,
+      "accuracy": 0.9919276237487793,
+      "auroc": 0.9871636182110357,
+      "image": "124_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9449711307125528,
+      "sensitivity": 0.9425860934415442,
+      "specificity": 0.995284602710106,
+      "accuracy": 0.9909312725067139,
+      "auroc": 0.9939034833428573,
+      "image": "125_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9155012388365458,
+      "sensitivity": 0.9236318376895571,
+      "specificity": 0.99428108686916,
+      "accuracy": 0.9902346134185791,
+      "auroc": 0.9874719522760753,
+      "image": "126_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.8919366043357134,
+      "sensitivity": 0.8649070335938368,
+      "specificity": 0.9959560738323189,
+      "accuracy": 0.9892075061798096,
+      "auroc": 0.9809978401608427,
+      "image": "127_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9294890968143766,
+      "sensitivity": 0.9029579568800785,
+      "specificity": 0.9970044372158181,
+      "accuracy": 0.9904451370239258,
+      "auroc": 0.9898398929306641,
+      "image": "128_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.8752241853123471,
+      "sensitivity": 0.8464329949679383,
+      "specificity": 0.9951691696178626,
+      "accuracy": 0.987410306930542,
+      "auroc": 0.9782359096526296,
+      "image": "129_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9285944493092041,
+      "sensitivity": 0.9099552189445019,
+      "specificity": 0.9956596455100732,
+      "accuracy": 0.9888014793395996,
+      "auroc": 0.9855402768305015,
+      "image": "130_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9525753419182822,
+      "sensitivity": 0.963249918451826,
+      "specificity": 0.9946736946003816,
+      "accuracy": 0.9920783042907715,
+      "auroc": 0.998988843867438,
+      "image": "131_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9188215603037038,
+      "sensitivity": 0.9110897769762362,
+      "specificity": 0.9952895869009623,
+      "accuracy": 0.9901247024536133,
+      "auroc": 0.9923101847667186,
+      "image": "132_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.7975533428165007,
+      "sensitivity": 0.7375362839929492,
+      "specificity": 0.9968710426973881,
+      "accuracy": 0.9898204803466797,
+      "auroc": 0.9136494911377029,
+      "image": "133_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9423882603505143,
+      "sensitivity": 0.9373380454569712,
+      "specificity": 0.9954576307396025,
+      "accuracy": 0.9907839298248291,
+      "auroc": 0.9911152029181378,
+      "image": "134_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.8526400984907209,
+      "sensitivity": 0.7894850725394891,
+      "specificity": 0.9970488069254531,
+      "accuracy": 0.9876718521118164,
+      "auroc": 0.9557055675190702,
+      "image": "135_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.6599764563564585,
+      "sensitivity": 0.5408764804332299,
+      "specificity": 0.9977534430582439,
+      "accuracy": 0.9875352382659912,
+      "auroc": 0.8637058882504822,
+      "image": "136_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.804658986644918,
+      "sensitivity": 0.7655280105524519,
+      "specificity": 0.9965420903402424,
+      "accuracy": 0.9908633232116699,
+      "auroc": 0.9349435520533916,
+      "image": "137_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.788281074047196,
+      "sensitivity": 0.7161971670872838,
+      "specificity": 0.9978382198445428,
+      "accuracy": 0.9919314384460449,
+      "auroc": 0.9158072352380311,
+      "image": "138_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9520479208351402,
+      "sensitivity": 0.9605192813984688,
+      "specificity": 0.9940193630133163,
+      "accuracy": 0.9908521175384521,
+      "auroc": 0.9977406217942054,
+      "image": "139_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9076486128180068,
+      "sensitivity": 0.9363024262177257,
+      "specificity": 0.9936373781250696,
+      "accuracy": 0.990898609161377,
+      "auroc": 0.9950593982685064,
+      "image": "140_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.943102038646905,
+      "sensitivity": 0.9390460298979535,
+      "specificity": 0.9956579753880506,
+      "accuracy": 0.9913222789764404,
+      "auroc": 0.993798710327988,
+      "image": "141_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9490734980818389,
+      "sensitivity": 0.955496557388057,
+      "specificity": 0.9940970786672684,
+      "accuracy": 0.9905335903167725,
+      "auroc": 0.9953243455916522,
+      "image": "142_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9224816366052494,
+      "sensitivity": 0.9194190470924709,
+      "specificity": 0.992250301996151,
+      "accuracy": 0.9853410720825195,
+      "auroc": 0.9882519837780271,
+      "image": "143_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.8789486164210472,
+      "sensitivity": 0.8750404222018136,
+      "specificity": 0.9955575755145326,
+      "accuracy": 0.9911148548126221,
+      "auroc": 0.9915334281524384,
+      "image": "144_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.8181731161257157,
+      "sensitivity": 0.8927444062761117,
+      "specificity": 0.990793721703929,
+      "accuracy": 0.9877722263336182,
+      "auroc": 0.9904564512777612,
+      "image": "145_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9132727529544705,
+      "sensitivity": 0.9092414784490503,
+      "specificity": 0.9917431849979542,
+      "accuracy": 0.9841899871826172,
+      "auroc": 0.9842989779920812,
+      "image": "146_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9390094740551859,
+      "sensitivity": 0.9219855749984733,
+      "specificity": 0.9968437286673447,
+      "accuracy": 0.9915828704833984,
+      "auroc": 0.9945598213566708,
+      "image": "147_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9034066696484858,
+      "sensitivity": 0.9399633565408575,
+      "specificity": 0.9952598097417995,
+      "accuracy": 0.9934608936309814,
+      "auroc": 0.9974312899406937,
+      "image": "148_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.8502548100229349,
+      "sensitivity": 0.8027183151676448,
+      "specificity": 0.9972661938829765,
+      "accuracy": 0.9912359714508057,
+      "auroc": 0.966912927223551,
+      "image": "149_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9524970360803279,
+      "sensitivity": 0.9596913463474764,
+      "specificity": 0.9953027990269382,
+      "accuracy": 0.9925200939178467,
+      "auroc": 0.9985184464225068,
+      "image": "150_G.png",
+      "group": "glaucoma"
+    },
+    {
+      "dice": 0.9225225837925077,
+      "sensitivity": 0.9288212459113103,
+      "specificity": 0.99155559773271,
+      "accuracy": 0.9858763217926025,
+      "auroc": 0.9954802255096186,
+      "image": "151_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.8844018613295412,
+      "sensitivity": 0.9430966815906504,
+      "specificity": 0.9836445554495746,
+      "accuracy": 0.9804251194000244,
+      "auroc": 0.9932748961365827,
+      "image": "152_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.7835382128204738,
+      "sensitivity": 0.7102070862767326,
+      "specificity": 0.9923965852624204,
+      "accuracy": 0.9729294776916504,
+      "auroc": 0.960807063914465,
+      "image": "153_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.7630043874605015,
+      "sensitivity": 0.6801616315546297,
+      "specificity": 0.9935816210985492,
+      "accuracy": 0.9751443862915039,
+      "auroc": 0.9551785034457394,
+      "image": "154_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.883457215373459,
+      "sensitivity": 0.850436504993303,
+      "specificity": 0.9956755156305129,
+      "accuracy": 0.9877386093139648,
+      "auroc": 0.9898636138432516,
+      "image": "155_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9043430410803609,
+      "sensitivity": 0.8870279812511414,
+      "specificity": 0.9953387747223896,
+      "accuracy": 0.9889755249023438,
+      "auroc": 0.9912641629135186,
+      "image": "156_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.8987951362621547,
+      "sensitivity": 0.90744636337061,
+      "specificity": 0.9898551041222953,
+      "accuracy": 0.9829995632171631,
+      "auroc": 0.9902784319321789,
+      "image": "157_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9014123312449838,
+      "sensitivity": 0.9119488089972065,
+      "specificity": 0.9904824899864035,
+      "accuracy": 0.9843025207519531,
+      "auroc": 0.991376650621952,
+      "image": "158_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9391560243999544,
+      "sensitivity": 0.9546243077193012,
+      "specificity": 0.9927949985198947,
+      "accuracy": 0.9895792007446289,
+      "auroc": 0.9962940118533433,
+      "image": "159_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9415783977323586,
+      "sensitivity": 0.9654162564453418,
+      "specificity": 0.9920096319387328,
+      "accuracy": 0.9897298812866211,
+      "auroc": 0.9979033472074387,
+      "image": "160_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9328908033801756,
+      "sensitivity": 0.9210559188451941,
+      "specificity": 0.995210220689322,
+      "accuracy": 0.9891242980957031,
+      "auroc": 0.9966034461924486,
+      "image": "161_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.91959500944819,
+      "sensitivity": 0.9307356303808771,
+      "specificity": 0.9919765579736596,
+      "accuracy": 0.9871363639831543,
+      "auroc": 0.9967687585657296,
+      "image": "162_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9186816364547292,
+      "sensitivity": 0.9078086529483886,
+      "specificity": 0.9947032665757936,
+      "accuracy": 0.9884681701660156,
+      "auroc": 0.9923377875474791,
+      "image": "163_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9035815857014035,
+      "sensitivity": 0.8938326063160646,
+      "specificity": 0.9933420073096982,
+      "accuracy": 0.9860811233520508,
+      "auroc": 0.9909881592062595,
+      "image": "164_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.8959548791487321,
+      "sensitivity": 0.9019792648444863,
+      "specificity": 0.9885239672398854,
+      "accuracy": 0.9804456233978271,
+      "auroc": 0.9872801056749476,
+      "image": "165_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.8881912896965044,
+      "sensitivity": 0.8698184685355035,
+      "specificity": 0.9910749261731936,
+      "accuracy": 0.9800019264221191,
+      "auroc": 0.9854789521174575,
+      "image": "166_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.8761379796531061,
+      "sensitivity": 0.837800849045913,
+      "specificity": 0.9933241614034559,
+      "accuracy": 0.9805631637573242,
+      "auroc": 0.988855656490211,
+      "image": "167_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.8669911433814729,
+      "sensitivity": 0.8376951324273042,
+      "specificity": 0.992234503897452,
+      "accuracy": 0.9805252552032471,
+      "auroc": 0.9867805679840106,
+      "image": "168_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9376910345654977,
+      "sensitivity": 0.9336687182522337,
+      "specificity": 0.9944401042245223,
+      "accuracy": 0.9891033172607422,
+      "auroc": 0.9942148411890409,
+      "image": "169_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9278057219222838,
+      "sensitivity": 0.9074972533861538,
+      "specificity": 0.9952285308099796,
+      "accuracy": 0.9874036312103271,
+      "auroc": 0.9916550479525823,
+      "image": "170_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.948175229542205,
+      "sensitivity": 0.9619274561959262,
+      "specificity": 0.9931259319695419,
+      "accuracy": 0.9902260303497314,
+      "auroc": 0.9971344278801357,
+      "image": "171_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.947270027758053,
+      "sensitivity": 0.9574908454067823,
+      "specificity": 0.9935570848058716,
+      "accuracy": 0.990262508392334,
+      "auroc": 0.9981684474474736,
+      "image": "172_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9172388205584435,
+      "sensitivity": 0.9331183220461426,
+      "specificity": 0.9901911543120513,
+      "accuracy": 0.9851620197296143,
+      "auroc": 0.9940224647909429,
+      "image": "173_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9060288598735395,
+      "sensitivity": 0.8894258027936705,
+      "specificity": 0.9924640410437057,
+      "accuracy": 0.9829318523406982,
+      "auroc": 0.9904726139590347,
+      "image": "174_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9013019541744585,
+      "sensitivity": 0.8792796611251401,
+      "specificity": 0.9925996441959631,
+      "accuracy": 0.982018232345581,
+      "auroc": 0.9920995195216978,
+      "image": "175_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.908249958578147,
+      "sensitivity": 0.9047307093651845,
+      "specificity": 0.9909306025855202,
+      "accuracy": 0.9828367233276367,
+      "auroc": 0.9915845689748691,
+      "image": "176_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.8996410719341614,
+      "sensitivity": 0.9107007446745615,
+      "specificity": 0.9883569518628745,
+      "accuracy": 0.981154203414917,
+      "auroc": 0.9905870078495325,
+      "image": "177_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.8946991806755976,
+      "sensitivity": 0.9022436640843655,
+      "specificity": 0.9883150941681086,
+      "accuracy": 0.9803524017333984,
+      "auroc": 0.9893003509643918,
+      "image": "178_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9471582486519002,
+      "sensitivity": 0.956980523885238,
+      "specificity": 0.993857674965693,
+      "accuracy": 0.9906172752380371,
+      "auroc": 0.997932191907109,
+      "image": "179_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9408149649143719,
+      "sensitivity": 0.923599460208622,
+      "specificity": 0.9966118954137441,
+      "accuracy": 0.99088454246521,
+      "auroc": 0.9955649933442864,
+      "image": "180_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.949879361856329,
+      "sensitivity": 0.9490638329076176,
+      "specificity": 0.9958342513547928,
+      "accuracy": 0.9921846389770508,
+      "auroc": 0.9972399100662591,
+      "image": "181_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.943126155410086,
+      "sensitivity": 0.9204765486230018,
+      "specificity": 0.9969083809373198,
+      "accuracy": 0.9900758266448975,
+      "auroc": 0.9962242439824033,
+      "image": "182_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9335357667164386,
+      "sensitivity": 0.9066619546242501,
+      "specificity": 0.9969635808174043,
+      "accuracy": 0.9898967742919922,
+      "auroc": 0.9918249667340353,
+      "image": "183_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9401777379169522,
+      "sensitivity": 0.9105027545387753,
+      "specificity": 0.9974779144455291,
+      "accuracy": 0.9898858070373535,
+      "auroc": 0.9960301223434747,
+      "image": "184_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9166224053478403,
+      "sensitivity": 0.9309365924359904,
+      "specificity": 0.9903810830230584,
+      "accuracy": 0.9851789474487305,
+      "auroc": 0.9923882836683174,
+      "image": "185_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9071954674220963,
+      "sensitivity": 0.9133541158100767,
+      "specificity": 0.9904822719327008,
+      "accuracy": 0.9837930202484131,
+      "auroc": 0.9945321706863013,
+      "image": "186_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9208057556301977,
+      "sensitivity": 0.9507185648896069,
+      "specificity": 0.9893854748603352,
+      "accuracy": 0.9860985279083252,
+      "auroc": 0.9957780700349083,
+      "image": "187_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.8990726393571545,
+      "sensitivity": 0.8879731763149732,
+      "specificity": 0.9910441114967374,
+      "accuracy": 0.9814577102661133,
+      "auroc": 0.99050072109634,
+      "image": "188_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9192889271766282,
+      "sensitivity": 0.9019024650218832,
+      "specificity": 0.994142491889423,
+      "accuracy": 0.9859721660614014,
+      "auroc": 0.9911029570058751,
+      "image": "189_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9200423479984433,
+      "sensitivity": 0.9022161672698822,
+      "specificity": 0.9943639760413481,
+      "accuracy": 0.9863331317901611,
+      "auroc": 0.9921235185636691,
+      "image": "190_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9018055272430764,
+      "sensitivity": 0.8842841396483092,
+      "specificity": 0.9929983793387807,
+      "accuracy": 0.9839215278625488,
+      "auroc": 0.9896869747742928,
+      "image": "191_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.8984711631111988,
+      "sensitivity": 0.8869075339469324,
+      "specificity": 0.9919403666821962,
+      "accuracy": 0.9830679893493652,
+      "auroc": 0.9902557639071566,
+      "image": "192_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9395336713282156,
+      "sensitivity": 0.9464115510953217,
+      "specificity": 0.9931859727276326,
+      "accuracy": 0.9889388084411621,
+      "auroc": 0.9955854229931085,
+      "image": "193_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9412263351229161,
+      "sensitivity": 0.9414406280667321,
+      "specificity": 0.9940844855396349,
+      "accuracy": 0.989288330078125,
+      "auroc": 0.9964052576792836,
+      "image": "194_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9290808081202065,
+      "sensitivity": 0.9413900401272056,
+      "specificity": 0.9915323659857066,
+      "accuracy": 0.9869949817657471,
+      "auroc": 0.9946915277222305,
+      "image": "195_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9357828074485137,
+      "sensitivity": 0.937798234024687,
+      "specificity": 0.9939649579039755,
+      "accuracy": 0.9892923831939697,
+      "auroc": 0.9930566143341174,
+      "image": "196_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9204689047038166,
+      "sensitivity": 0.9380801329044415,
+      "specificity": 0.9906292448279908,
+      "accuracy": 0.9861345291137695,
+      "auroc": 0.9922012664878644,
+      "image": "197_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9422819080765522,
+      "sensitivity": 0.958564420232952,
+      "specificity": 0.9927458086967241,
+      "accuracy": 0.98976731300354,
+      "auroc": 0.9979592468664769,
+      "image": "198_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9264124373057947,
+      "sensitivity": 0.9538815951919389,
+      "specificity": 0.9894763754028335,
+      "accuracy": 0.9862456321716309,
+      "auroc": 0.9949677803924613,
+      "image": "199_N.png",
+      "group": "normal"
+    },
+    {
+      "dice": 0.9121890450324516,
+      "sensitivity": 0.906490242275395,
+      "specificity": 0.9914534757912177,
+      "accuracy": 0.9833457469940186,
+      "auroc": 0.9886887051629066,
+      "image": "200_N.png",
+      "group": "normal"
+    }
+  ]
+}

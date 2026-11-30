@@ -8,10 +8,10 @@ Two projects on public colour fundus photographs, trained on a Linux cloud GPU (
 
 | Model | Quadratic weighted kappa (95% CI) | Accuracy | Macro F1 | Referable DR (grade ≥ 2) AUROC | Sensitivity | Specificity | Precision | F1 |
 |---|---|---|---|---|---|---|---|---|
-| DINOv2 ViT-S/14 | **0.793** (0.744–0.837) | 0.627 | 0.562 | **0.932** | 0.822 | 0.895 | 0.865 | 0.843 |
-| ResNet-18 | 0.758 (0.698–0.810) | 0.635 | 0.557 | 0.931 | 0.783 | 0.900 | 0.865 | 0.822 |
+| DINOv2 ViT-S/14 | 0.782 (0.733–0.825) | 0.630 | 0.562 | **0.938** | 0.833 | 0.895 | 0.867 | 0.850 |
+| ResNet-18 | **0.791** (0.741–0.833) | 0.598 | 0.524 | 0.916 | 0.806 | 0.895 | 0.863 | 0.833 |
 
-The vision transformer agrees better with the reference grades (kappa) and finds more referable disease at similar specificity. Exact-grade accuracy is modest for both: neighbouring grades are often confused, and 224 px images lose microaneurysms.
+The two models agree with the reference grades about equally (kappa CIs overlap almost completely); DINOv2 ranks referable disease slightly better. Exact-grade accuracy is modest for both: neighbouring grades are often confused, and 224 px images lose microaneurysms. With only 120 validation images, checkpoint selection is noisy: the first run (before the augmentation fix below) had DINOv2 0.793 and ResNet-18 0.758, so the ranking between the two models should not be over-read.
 
 ## D. Retinal vessel segmentation
 **Data:** FIVES (Jin et al., *Scientific Data* 2022, https://doi.org/10.1038/s41597-022-01564-3, CC BY 4.0): 2048 × 2048 fundus photographs with manual vessel annotations. Official test set: 200 images, 50 each from normal, AMD, diabetic retinopathy and glaucoma eyes.
@@ -21,14 +21,14 @@ Test set (200 images; per-image metrics averaged, 95% bootstrap CI over images; 
 
 | Dice | Sensitivity | Specificity | Accuracy | Pixel AUROC |
 |---|---|---|---|---|
-| **0.902** (0.887–0.913) | 0.895 (0.879–0.908) | 0.994 (0.994–0.995) | 0.988 | 0.983 (0.977–0.988) |
+| **0.904** (0.889–0.915) | 0.893 (0.877–0.907) | 0.995 (0.994–0.995) | 0.989 | 0.984 (0.977–0.988) |
 
-By group (Dice): AMD 0.926, normal 0.912, diabetic retinopathy 0.906, **glaucoma 0.862**. In the saved examples, most misses are thin peripheral vessels.
+By group (Dice): AMD 0.929, normal 0.914, diabetic retinopathy 0.908, **glaucoma 0.864**. In the saved examples, most misses are thin peripheral vessels. (First run, before the augmentation fix: Dice 0.902.)
 
 ![example](results/example_0_AMD.png)
 *Left to right: fundus image (greyscale), manual annotation, model prediction.*
 
-**Augmentation note:** in both projects the random rotation/flip matrix leaves the vertical flip off the −sin term, so on vertically flipped samples it adds a mild shear as well as rotating. It is applied identically to image and mask, so it is still a valid augmentation; the code is kept as run so the results reproduce (see the comment in `vessels.py` and `dr_grading.py`).
+**Correction (30 Nov 2026):** the first run's random rotation/flip matrix left the vertical flip off the −sin term, so vertically flipped samples were also sheared. This was fixed (`rotation @ diag(fx, fy)`) and both projects were re-run; the tables show the corrected runs. First-run outputs are kept in `results/v1_before_aug_fix/`.
 
 **Deviation from protocol:** one training image in the official archive (`train/Original/447_G.png`) is truncated and could not be read, so 599 of 600 training images were used (539 train / 60 validation). The test set is complete.
 

@@ -34,11 +34,8 @@ def to_input(x_uint8, dev, train):
         ang = torch.empty(B, device=dev).uniform_(-15, 15) * math.pi / 180
         fx = torch.where(torch.rand(B, device=dev) < 0.5, -1.0, 1.0)
         fy = torch.where(torch.rand(B, device=dev) < 0.5, -1.0, 1.0)
-        # NOTE: the -sin term is not multiplied by the vertical flip, so when fy = -1 this matrix is a rotation
-        # plus a mild shear (up to ~0.5 at 15 degrees), not a pure rotation + flip. It is applied identically to
-        # image and mask, so it is a valid augmentation; it is kept as run so the published results reproduce.
         th = torch.zeros(B, 2, 3, device=dev)
-        th[:, 0, 0] = s * torch.cos(ang) * fx; th[:, 0, 1] = -s * torch.sin(ang)
+        th[:, 0, 0] = s * torch.cos(ang) * fx; th[:, 0, 1] = -s * torch.sin(ang) * fy  # scale * rotation @ diag(fx, fy)
         th[:, 1, 0] = s * torch.sin(ang) * fx; th[:, 1, 1] = s * torch.cos(ang) * fy
         th[:, :, 2] = (1 - s).unsqueeze(1) * torch.empty(B, 2, device=dev).uniform_(-1, 1)
         x = F.grid_sample(x, F.affine_grid(th, x.shape, align_corners=False), align_corners=False)

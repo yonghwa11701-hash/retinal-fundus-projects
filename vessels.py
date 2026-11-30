@@ -53,6 +53,9 @@ def augment(x, y, dev):
     ang = torch.empty(B, device=dev).uniform_(-15, 15) * math.pi / 180
     fx = torch.where(torch.rand(B, device=dev) < 0.5, -1.0, 1.0)
     fy = torch.where(torch.rand(B, device=dev) < 0.5, -1.0, 1.0)
+    # NOTE: the -sin term is not multiplied by the vertical flip, so when fy = -1 this matrix is a rotation
+    # plus a mild shear (up to ~0.5 at 15 degrees), not a pure rotation + flip. It is applied identically to
+    # image and mask, so it is a valid augmentation; it is kept as run so the published results reproduce.
     th = torch.zeros(B, 2, 3, device=dev)
     th[:, 0, 0] = torch.cos(ang) * fx; th[:, 0, 1] = -torch.sin(ang)
     th[:, 1, 0] = torch.sin(ang) * fx; th[:, 1, 1] = torch.cos(ang) * fy
@@ -78,7 +81,7 @@ def predict(model, X, dev):
 def scores(prob, gt):
     pred = prob >= 0.5; g = gt.astype(bool)
     tp = (pred & g).sum(); fp = (pred & ~g).sum(); fn = (~pred & g).sum(); tn = (~pred & ~g).sum()
-    sub = np.random.default_rng(0).choice(prob.size, 200000, replace=False)
+    sub = np.random.default_rng(0).choice(prob.size, min(prob.size, 200000), replace=False)  # pixel subsample for AUROC
     return dict(dice=2 * tp / (2 * tp + fp + fn), sensitivity=tp / (tp + fn), specificity=tn / (tn + fp),
                 accuracy=(tp + tn) / prob.size, auroc=roc_auc_score(g.ravel()[sub], prob.ravel()[sub]))
 

@@ -44,7 +44,8 @@ def dr():
 @app.function(gpu="L4", volumes={"/vol": vol}, timeout=7200, memory=32768)
 def vessels():
     root = V / "data/fives"
-    if not any(root.rglob("*.png")) if root.exists() else True:
+    have_images = root.exists() and any(root.rglob("*.png"))
+    if not have_images:
         root.mkdir(parents=True, exist_ok=True)
         rar = V / "data/fives.rar"
         if not rar.exists():

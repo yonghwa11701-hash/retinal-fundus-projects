@@ -28,6 +28,8 @@ By group (Dice): AMD 0.926, normal 0.912, diabetic retinopathy 0.906, **glaucoma
 ![example](results/example_0_AMD.png)
 *Left to right: fundus image (greyscale), manual annotation, model prediction.*
 
+**Augmentation note:** in both projects the random rotation/flip matrix leaves the vertical flip off the −sin term, so on vertically flipped samples it adds a mild shear as well as rotating. It is applied identically to image and mask, so it is still a valid augmentation; the code is kept as run so the results reproduce (see the comment in `vessels.py` and `dr_grading.py`).
+
 **Deviation from protocol:** one training image in the official archive (`train/Original/447_G.png`) is truncated and could not be read, so 599 of 600 training images were used (539 train / 60 validation). The test set is complete.
 
 ## What this does and does not show
@@ -41,6 +43,8 @@ modal run modal_app.py::dr        # downloads RetinaMNIST, trains both models
 modal run modal_app.py::vessels   # downloads FIVES (1.8 GB), trains the U-Net
 modal volume get retinal-fundus results ./results
 ```
+To run locally instead: `pip install -r requirements.txt`, then `python dr_grading.py ...` / `python vessels.py ...` (usage at the top of each file). Quick checks on synthetic data: `python tests/test_core.py`.
+
 Test-set predictions and full metrics (including per-image vessel scores) are in `results/`. Model weights are not included.
 
 Built with an AI coding assistant.

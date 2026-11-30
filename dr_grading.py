@@ -54,10 +54,19 @@ def predict(model, X, dev, bs=128):
 
 
 def qwk(y, pred):
+    """Quadratic weighted kappa between true and predicted DR grades.
+
+    >>> float(qwk([0, 1, 2, 3, 4], [0, 1, 2, 3, 4]))
+    1.0
+    """
     return cohen_kappa_score(y, pred, weights="quadratic")
 
 
 def evaluate(y, p, B=2000, seed=42):
+    """y: (n,) grades 0..4; p: (n, 5) probabilities. Referable DR = grade >= 2."""
+    assert p.shape == (len(y), 5), f"p must be (n, 5), got {p.shape}"
+    assert set(np.unique(y)) <= set(range(5)), "grades must be 0..4"
+    assert np.allclose(p.sum(1), 1, atol=1e-3), "rows of p must be probabilities"
     pred = p.argmax(1)
     rng = np.random.default_rng(seed)
     boots = [qwk(y[i], pred[i]) for i in (rng.integers(0, len(y), len(y)) for _ in range(B))]

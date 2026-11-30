@@ -76,6 +76,15 @@ def predict(model, X, dev):
 
 
 def scores(prob, gt):
+    """Pixel metrics at threshold 0.5. prob: vessel probabilities in [0, 1]; gt: binary mask, same shape.
+
+    >>> m = np.zeros((4, 4)); m[1:3, 1] = 1
+    >>> s = scores(m, m.astype(np.uint8)); float(s["dice"]), float(s["specificity"])
+    (1.0, 1.0)
+    """
+    assert prob.shape == gt.shape, f"shape mismatch {prob.shape} vs {gt.shape}"
+    assert prob.min() >= 0 and prob.max() <= 1, "prob must be in [0, 1]"
+    assert set(np.unique(gt)) <= {0, 1, True, False}, "gt must be binary"
     pred = prob >= 0.5; g = gt.astype(bool)
     tp = (pred & g).sum(); fp = (pred & ~g).sum(); fn = (~pred & g).sum(); tn = (~pred & ~g).sum()
     sub = np.random.default_rng(0).choice(prob.size, min(prob.size, 200000), replace=False)  # pixel subsample for AUROC

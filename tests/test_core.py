@@ -34,6 +34,22 @@ def test_dr_perfect_grades():
     assert r["qwk"] == 1 and r["referable_auroc"] == 1 and r["referable_sensitivity"] == 1
 
 
+def test_doctests():
+    import doctest, dr_grading
+    for mod in (vessels, dr_grading):
+        r = doctest.testmod(mod)
+        assert r.failed == 0, (mod.__name__, r)
+
+
+def test_bad_input_is_rejected():
+    y = np.arange(5); bad = np.full((5, 5), 0.5)
+    try:
+        evaluate(y, bad, B=5)
+    except AssertionError:
+        return
+    raise AssertionError("evaluate accepted non-probability input")
+
+
 if __name__ == "__main__":
     for name, f in list(globals().items()):
         if name.startswith("test_"):

@@ -34,6 +34,7 @@ By group (Dice): AMD 0.929, normal 0.914, diabetic retinopathy 0.908, **glaucoma
 
 ## What this does and does not show
 - Both datasets come from single sources; there is no external validation, and no wide-field (Optos/CLARUS) images.
+- Vessel specificity, accuracy and pixel AUROC are computed over the whole image, including the black area outside the circular field of view, so they are optimistic; Dice and sensitivity do not use true negatives and are unaffected.
 - RetinaMNIST is small and downsampled; grades 3–4 are rare, so per-grade estimates are noisy.
 - Learning exercises on public data, not clinical tools.
 
